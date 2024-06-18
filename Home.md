@@ -1,7 +1,29 @@
 ## Welcome
 
-Welcome to the Semester-Vulnerability-Scraper wiki! This wiki provides an overview of the project, a guide on how to use the script, and documentation for the code. The documentation is organized by the order of execution. As such, the first page contains the entry point and the functions that are executed first, while the last pages contain the functions executed last. You can navigate the entire documentation using the sidebar on the right of the screen or through the ‘Next Page’ sections located at the bottom of each documentation page.
+Welcome to the wiki template! This template will outline how to document code using GitHub wikis. More information about the style guide will be provided in the _ section. The Semester-Vulnerability-Scraper can also be used as a reference.
+
+The welcome section should include a brief description of the project.
 
 ***
 
 ## Project Purpose
+
+The project purpose section should contain a short description of the project and its purpose
+
+***
+
+* ## [User Manual](User-Manual)
+* ## [Documentation](Libraries-&-Global-Variables)
+
+***
+
+## Contributors
+
+#### Script Author
+- [Jackson Roseberry](https://github.com/jacksonslibrary)
+
+#### Documentation Authors
+- [Cayman Freeman](https://github.com/CaymanFreeman)
+- [Matt Smith](https://github.com/rm0819)
+
+***
