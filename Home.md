@@ -3,9 +3,9 @@
 Welcome to the wiki template! This template will outline how to document code using GitHub wikis. More information about the style guide will be provided in the _ section. The Semester-Vulnerability-Scraper can also be used as a reference.
 
 The goal of the documentation is to answer three questions:
-*What does it do?  
-*How does it do that? 
-*Why does it do that? 
+* What does it do?  
+* How does it do that? 
+* Why does it do that? 
 
 The Welcome section should include a brief description of the project. (The "what")
 
