@@ -13,6 +13,8 @@ Any documentation should answer three questions for a project:
 
 When documenting a project, the answers to these three questions should be prevalent in most sections of documentation. 
 
+***
+
 ## Explaining the “What does it do?” 
 
 The questions “what does it do” and “how does it do that” may be difficult for some to explain at first even if we conceptually understand that the questions are different. However, I will attempt to show how they differ here and in the following section. 
