@@ -40,3 +40,5 @@ The answer to “how does it do that?” is often ninety percent of the writing 
 This question can also be rephrased as something like “why are we doing this?” or “why does this exist?”. The answer to “why does it do that?” is most often found under a section heading that reads something along the lines of “Project Purpose”. 
 
 ***Example:*** In reference to the get_manager() function: “We do this because we need to find out which managers are responsible for which scan folder so that we can get the vulnerability information to the proper manager.” 
+
+***
