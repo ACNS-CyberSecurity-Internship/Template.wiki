@@ -24,3 +24,19 @@ The answer to “what does it do?” is most often found within the name of the 
 **Example:** There is a page on the [Semester-Vulnerability-Scraper GitHub wiki](https://github.com/ACNS-CyberSecurity-Internship/Semester-Vulnerability-Scraper/wiki/Get-Manager) that explains a function called get_manager(). This is how the “what” is explained there: “The get_manager() function takes a string that specifies a folder and returns the corresponding manager.” 
 
 We do not describe _how_ the actions are being accomplished but only _what_ actions are taking place.
+
+***
+
+## Explaining the “How does it do that?”
+
+The answer to “how does it do that?” is often ninety percent of the writing that goes into documentation. This is the most intuitive question to answer in a project’s documentation. When answering this question, be sure you are staying on track and always tie back to the “what” that you are explaining. 
+
+**Example:** In reference to the get_manager() function: “We do this by referencing the hard-coded folder_manager_mapping dictionary and retrieving the corresponding manager value based on the provided folder. If a key that is inputted is not found in the dictionary, the string 'NULL' is returned instead.” 
+
+***
+
+## Explaining the “Why does it do that?” 
+
+This question can also be rephrased as something like “why are we doing this?” or “why does this exist?”. The answer to “why does it do that?” is most often found under a section heading that reads something along the lines of “Project Purpose”. 
+
+***Example:*** In reference to the get_manager() function: “We do this because we need to find out which managers are responsible for which scan folder so that we can get the vulnerability information to the proper manager.” 
