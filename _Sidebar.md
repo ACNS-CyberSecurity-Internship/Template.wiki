@@ -8,4 +8,6 @@
 * [Getting Started](User-Manual)
 
 ## Documentation
-* [Documentation wiki](documentation-wiki)
+* [Documentation Wiki](documentation-wiki)
+* [Style Guide](style-guide)
+    * [Documenting a Project](documenting-a-project)
