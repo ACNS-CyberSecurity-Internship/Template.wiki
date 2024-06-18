@@ -1,6 +1,6 @@
 ## Welcome
 
-Welcome to the wiki template! This template will outline how to document code using GitHub wikis. More information about the style guide will be provided in the [Style Guide](style-guide) section. The Semester-Vulnerability-Scraper can also be used as a reference.
+Welcome to the wiki template! This template will outline how to document code for the CSU Cybersecurity Internship GitHub using GitHub wikis. More information about the style guide will be provided in the [Style Guide](style-guide) section. The Semester-Vulnerability-Scraper can also be used as a reference.
 
 The goal of the documentation should be to answer three questions:
 * What does it do?
