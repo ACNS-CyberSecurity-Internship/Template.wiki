@@ -8,3 +8,4 @@
 * [Getting Started](User-Manual)
 
 ## Documentation
+* [Documentation wiki](documentation-wiki)
